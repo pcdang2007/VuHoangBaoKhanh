@@ -1,0 +1,28 @@
+registerPage({
+  label: "Reading 1",
+  title: "The Memory Man",
+  part: "Part 02 / Reading Record 01",
+  icon: "archive",
+  topic: "Neurology (decision-making)",
+  layout: "reading",
+  footer: "Part 2: Reading Record 1 · Graded Reader",
+  content: readingRecord({
+    photo: "page_3",
+    alt: "A person looking through a microscope",
+    source: "Colleen Sheils &amp; John Chapman / Thomson Heinle – Footprint Reading Library",
+    type: "Graded Reader",
+    level: "Level 1",
+    reason: "I wanted to understand whether having an extraordinary memory is a natural genetic gift or a skill that ordinary people can train through practice.",
+    date: "2026-11-21",
+    dateLabel: "November 21, 2026",
+    length: "13 pages / 332 core words / ~15 min",
+    ease: "Comfortable",
+    wordCount: 76,
+    response: "The Memory Man is about Gianni Golfera, an Italian man who can memorize over 250 books and repeat sixty random numbers backwards. Neurobiologist Dr. Antonio Malgaroli studies whether Gianni’s gift comes from genetics or practice. I was surprised to learn that Gianni trains his brain daily and teaches regular people memory techniques. I recommend this book because it is inspiring and easy to follow. It connects directly to Neurology by showing how the brain stores information.",
+    vocabulary: [
+      ["heredity", "the passing of traits or genes from parents to children", "Good eyesight often runs in families because of heredity."],
+      ["capacity", "the total amount of information or things that the brain can hold", "Regular mental exercise can help us use more of our brain’s capacity."],
+      ["determination", "continuing to try hard to achieve something even when it is difficult", "With enough determination, any student can improve their English vocabulary."],
+    ],
+  }),
+});

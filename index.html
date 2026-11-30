@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12223a">
+  <meta name="author" content="Vu Hoang Bao Khanh">
+  <title>Thematic Reading–Writing Portfolio · Vu Hoang Bao Khanh</title>
+  <link rel="icon" href="image/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/components.js"></script>
+  <script defer src="components/page-1.js"></script>
+  <script defer src="components/page-2.js"></script>
+  <script defer src="components/page-3.js"></script>
+  <script defer src="components/page-4.js"></script>
+  <script defer src="components/page-5.js"></script>
+  <script defer src="components/page-6.js"></script>
+  <script defer src="components/page-7.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body class="portfolio">
+  <a class="skip-link" href="#main">Skip to portfolio</a>
+  <header class="site-header">
+    <div class="brand-area">
+      <img class="brand-area__logo" src="image/logo.svg" width="32" height="32" alt="">
+      <div class="brand-area__text">
+        <span class="brand-area__course">Reading–Writing B1</span>
+        <span class="brand-area__name">Vu Hoang Bao Khanh</span>
+      </div>
+    </div>
+    <nav class="page-list" aria-label="Portfolio pages">
+      <button class="page-list__button page-list__button--step" id="prev-page" type="button">
+        <span class="page-list__arrow" aria-hidden="true">‹</span> Prev
+      </button>
+      <ol class="page-list__items" id="page-items"></ol>
+      <div class="page-list__picker" id="page-picker">
+        <button class="page-list__trigger" id="page-picker-trigger" type="button" aria-expanded="false" aria-controls="page-options" aria-label="Choose portfolio page">
+          <span class="page-list__number" id="page-picker-number" aria-hidden="true">1</span>
+          <span class="page-list__trigger-label" id="page-picker-label">Cover</span>
+          <span class="page-list__chevron" aria-hidden="true"></span>
+        </button>
+        <ol class="page-list__options" id="page-options" aria-label="Choose a page" hidden></ol>
+      </div>
+      <button class="page-list__button page-list__button--step" id="next-page" type="button">
+        Next <span class="page-list__arrow" aria-hidden="true">›</span>
+      </button>
+    </nav>
+    <div class="display-style">
+      <button class="display-style__button" id="display-style" type="button" aria-controls="main" aria-pressed="false" aria-label="View All Pages">
+        <span class="display-style__icon" aria-hidden="true"></span>
+        <span id="display-style-label" aria-hidden="true">Single Slide</span>
+      </button>
+    </div>
+  </header>
+  <main class="deck" id="main" tabindex="-1">
+    <noscript><p class="deck__notice">Enable JavaScript to open the portfolio.</p></noscript>
+  </main>
+  <nav class="page-dock" id="page-dock" aria-label="Jump to a portfolio page">
+    <button class="page-dock__toggle" id="page-dock-toggle" type="button" aria-label="Show page titles" aria-expanded="false" aria-controls="page-dock-items">
+      <span class="page-dock__grip" aria-hidden="true"></span>
+    </button>
+    <ol class="page-dock__items" id="page-dock-items"></ol>
+  </nav>
+  <p class="screen-reader-status" id="page-status" role="status" aria-atomic="true"></p>
+</body>
+</html>
