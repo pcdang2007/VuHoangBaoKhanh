@@ -9,7 +9,7 @@ registerPage({
   content: readingRecord({
     photo: "page_4",
     alt: "A shopper checking a product in a supermarket aisle",
-    source: "Elsevier Connect (featuring neuroscientist Nicole Avena, Icahn School of Medicine at Mount Sinai)",
+    source: "Elsevier",
     type: "Online Article",
     reason: "I often crave snacks like potato chips and ice cream, so I wanted to read the scientific explanation behind why junk food is so hard to stop eating.",
     date: "2026-11-22",
