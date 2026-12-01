@@ -9,9 +9,8 @@ registerPage({
   content: readingRecord({
     photo: "page_3",
     alt: "A person looking through a microscope",
-    source: "Colleen Sheils &amp; John Chapman / Thomson Heinle – Footprint Reading Library",
+    source: "Thomson Heinle",
     type: "Graded Reader",
-    level: "Level 1",
     reason: "I wanted to understand whether having an extraordinary memory is a natural genetic gift or a skill that ordinary people can train through practice.",
     date: "2026-11-21",
     dateLabel: "November 21, 2026",
