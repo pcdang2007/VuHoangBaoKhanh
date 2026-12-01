@@ -62,7 +62,7 @@ function createPage(page, number) {
 }
 
 // Both reading records share the same structure. Each component supplies its own text.
-function readingRecord({ photo, alt, source, type, level, reason, date, dateLabel, length, ease, wordCount, response, vocabulary }) {
+function readingRecord({ photo, alt, source, type, reason, date, dateLabel, length, ease, wordCount, response, vocabulary }) {
   return `
     <div class="reading-layout">
       <div class="reading-layout__column">
@@ -70,7 +70,7 @@ function readingRecord({ photo, alt, source, type, level, reason, date, dateLabe
         <section class="card card--record">
           <h3 class="card__eyebrow">A. My Choice</h3>
           <p><strong>Author / Source&#58;</strong> ${source}</p>
-          <p><strong>Type&#58;</strong> ${type} <strong class="card__inline-label">Level&#58;</strong>${level ? ` ${level}` : ""}</p>
+          <p><strong>Type&#58;</strong> ${type}</p>
           <p><strong>Why I chose it&#58;</strong> ${reason}</p>
         </section>
         <section class="card card--record">
